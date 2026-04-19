@@ -4,10 +4,11 @@
 // ─────────────────────────────────────────────────────────────
 session_start();
 
-$db_host = getenv('DB_HOST') ?: "localhost";
-$db_user = getenv('DB_USER') ?: "root";
-$db_pass = getenv('DB_PASS') ?: "";
-$db_name = getenv('DB_NAME') ?: "conf_db";
+// ── Change these to your InfinityFree database details ──────
+$db_host = getenv('DB_HOST') ?: "sql.infinityfree.com";   // InfinityFree MySQL host
+$db_user = getenv('DB_USER') ?: "epiz_XXXXXXX";           // Your InfinityFree DB username
+$db_pass = getenv('DB_PASS') ?: "YOUR_DB_PASSWORD";        // Your DB password
+$db_name = getenv('DB_NAME') ?: "epiz_XXXXXXX_conf_db";   // Your full DB name
 
 $conn = new mysqli($db_host, $db_user, $db_pass, $db_name);
 if ($conn->connect_error) {
